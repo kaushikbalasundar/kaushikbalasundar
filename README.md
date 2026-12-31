@@ -15,7 +15,7 @@
 
 Hi, I'm Kaushik. I design and build robotics systems that need to hold up in the real world, starting from safety requirements all the way down to simulation, control, and hardware.
 
-Right now I'm at **Google (Intrinsic)** working on industrial physical AI, physics simulation, and developer tooling (including the open-source [AI for Industry Challenge](https://github.com/intrinsic-dev/aic)). Before this, I spent a few years building safety-critical surgical robotics at **Noah Medical** and **Smith+Nephew**, did my MS in Robotic Systems Development at **Carnegie Mellon**, and worked on actuator modeling across a mobile manipulator fleet at **Google X (Everyday Robots)**.
+Right now I'm at **Google (Intrinsic)** working on industrial physical AI, physics simulation, and developer tooling. Before this, I spent a few years building safety-critical surgical robotics at **Noah Medical** and **Smith+Nephew**, did my MS in Robotic Systems Development at **Carnegie Mellon**, and worked on actuator modeling across a mobile manipulator fleet at **Google X (Everyday Robots)**.
 
 - **Papers, talks & guitar strings:** [kaushikb.com](https://kaushikb.com)
 - **Stack:** `C++` · `Python` · `Rust` · `ROS 2` · `MuJoCo` · `Gazebo` · `PyBullet` · `Pixi`
