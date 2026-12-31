@@ -17,6 +17,5 @@ Hi, I'm Kaushik. I design and build robotics systems that need to hold up in the
 
 Right now I'm at **Google (Intrinsic)** working on industrial physical AI, simulation parity, and developer tooling (including the open-source [AI for Industry Challenge](https://github.com/intrinsic-dev/aic)). Before this, I spent a few years building safety-critical surgical robotics at **Noah Medical** and **Smith+Nephew**, did my MS in Robotic Systems Development at **Carnegie Mellon**, and modeled manipulator fleets at **Google X (Everyday Robots)**.
 
-- **Lately:** Core contributor to [`intrinsic-dev/aic`](https://github.com/intrinsic-dev/aic) and building [`magicreach`](https://github.com/kaushikbalasundar/magicreach), a 3D robotic workspace analysis studio and Pixi + ROS 2 kinematic toolkit.
 - **Papers, talks & guitar strings:** [kaushikb.com](https://kaushikb.com)
 - **Stack:** `C++` · `Python` · `Rust` · `ROS 2` · `MuJoCo` · `Gazebo` · `PyBullet` · `Pixi`
