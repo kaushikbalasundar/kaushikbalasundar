@@ -45,9 +45,9 @@
     Robotics Systems Architect · Safety-Critical Systems &amp; Physical AI
   </text>
 
-  <!-- Chronological Tag Line -->
-  <text x="28" y="172" fill="#8490a3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8" letter-spacing="0.3">
-    IISc → Dubai Future Labs → CMU → Google X → Smith+Nephew → Noah Medical → Google (Intrinsic)
+  <!-- Reverse-Chronological Experience Line (Most Recent First) -->
+  <text x="28" y="172" fill="#8490a3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.6" letter-spacing="0.3">
+    Google (Intrinsic) · Noah Medical · Smith+Nephew · CMU · Google X · Dubai Future Labs · IISc
   </text>
 
   <!-- Right Minimalist Visual Motif: 6 Guitar Strings + Systems Architecture Nodes -->
