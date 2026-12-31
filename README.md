@@ -20,5 +20,3 @@ Right now I'm at **Google (Intrinsic)** working on industrial physical AI, simul
 - **Lately:** Core contributor to [`intrinsic-dev/aic`](https://github.com/intrinsic-dev/aic) and building [`magicreach`](https://github.com/kaushikbalasundar/magicreach), a 3D robotic workspace analysis studio and Pixi + ROS 2 kinematic toolkit.
 - **Papers, talks & guitar strings:** [kaushikb.com](https://kaushikb.com)
 - **Stack:** `C++` · `Python` · `Rust` · `ROS 2` · `MuJoCo` · `Gazebo` · `PyBullet` · `Pixi`
-
-<sub>*Most of my day-to-day engineering lives in internal company repositories, so the green squares below only reflect open-source and personal work.*</sub>
