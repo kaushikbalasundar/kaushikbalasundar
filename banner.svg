@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-label="Kaushik Balasundar - Robotics Systems Architect">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11151b" />
+      <stop offset="65%" stop-color="#151b23" />
+      <stop offset="100%" stop-color="#1b1816" />
+    </linearGradient>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e84c22" />
+      <stop offset="55%" stop-color="#f5a623" />
+      <stop offset="100%" stop-color="#22d3be" />
+    </linearGradient>
+    <radialGradient id="glowOrange" cx="84%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#e84c22" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#e84c22" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowTeal" cx="15%" cy="85%" r="36%">
+      <stop offset="0%" stop-color="#22d3be" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#22d3be" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="0.5" y="0.5" width="879" height="195" rx="16" fill="url(#bg)" stroke="rgba(255,255,255,0.12)" />
+  <rect x="1" y="1" width="878" height="194" rx="15" fill="url(#grid)" />
+  <rect x="1" y="1" width="878" height="194" rx="15" fill="url(#glowOrange)" />
+  <rect x="1" y="1" width="878" height="194" rx="15" fill="url(#glowTeal)" />
+
+  <!-- Top Hairline Spectrum -->
+  <rect x="28" y="22" width="124" height="3" rx="1.5" fill="url(#accentRule)" />
+
+  <!-- Left Typography -->
+  <text x="28" y="54" fill="#98a3b3" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">
+    GOOGLE (INTRINSIC) · BAY AREA · CMU MRSD
+  </text>
+
+  <text x="28" y="102" fill="#f5f7fa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1">
+    Kaushik Balasundar
+  </text>
+
+  <text x="28" y="132" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500">
+    Robotics Systems Architect · Safety-Critical Systems &amp; Physical AI
+  </text>
+
+  <!-- Chronological Tag Line -->
+  <text x="28" y="166" fill="#7c8798" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.4">
+    IISc → Dubai Future Labs → CMU → Google X → Smith+Nephew → Noah Medical → Google (Intrinsic)
+  </text>
+
+  <!-- Right Minimalist Visual Motif: 6 Guitar Strings + Systems Architecture Nodes -->
+  <g transform="translate(612, 34)">
+    <!-- Subtle vertical fret / stage lines -->
+    <line x1="32" y1="6" x2="32" y2="112" stroke="rgba(255,255,255,0.12)" stroke-width="1.2" />
+    <line x1="94" y1="6" x2="94" y2="112" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+    <line x1="156" y1="6" x2="156" y2="112" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+    <line x1="218" y1="6" x2="218" y2="112" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+
+    <!-- 6 Horizontal Strings (graduated thickness) -->
+    <line x1="14" y1="14" x2="242" y2="14" stroke="rgba(216,221,230,0.42)" stroke-width="1" />
+    <line x1="14" y1="33" x2="242" y2="33" stroke="rgba(216,221,230,0.42)" stroke-width="1.2" />
+    <line x1="14" y1="52" x2="242" y2="52" stroke="rgba(216,221,230,0.46)" stroke-width="1.4" />
+    <path d="M 14 71 Q 128 64 242 71" fill="none" stroke="#ff5b2e" stroke-opacity="0.88" stroke-width="1.8" />
+    <line x1="14" y1="90" x2="242" y2="90" stroke="rgba(207,164,122,0.52)" stroke-width="2" />
+    <line x1="14" y1="109" x2="242" y2="109" stroke="rgba(207,164,122,0.58)" stroke-width="2.3" />
+
+    <!-- Fretted / Architecture Nodes -->
+    <circle cx="63" cy="14" r="5" fill="#181e27" stroke="#ff5b2e" stroke-width="2" />
+    <circle cx="125" cy="33" r="5" fill="#181e27" stroke="#22d3be" stroke-width="2" />
+    <circle cx="187" cy="52" r="5" fill="#181e27" stroke="#ff5b2e" stroke-width="2" />
+    <circle cx="63" cy="71" r="6" fill="#e84c22" stroke="#ffb199" stroke-width="1.8" />
+    <circle cx="125" cy="90" r="5" fill="#181e27" stroke="#22d3be" stroke-width="2" />
+    <circle cx="187" cy="109" r="5" fill="#181e27" stroke="#f5a623" stroke-width="2" />
+
+    <!-- Caption -->
+    <text x="128" y="132" text-anchor="middle" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" letter-spacing="1.2">
+      SYSTEMS · CONTROLS · 6 STRINGS
+    </text>
+  </g>
+</svg>

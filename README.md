@@ -1,24 +1,24 @@
-### Kaushik Balasundar
+<p align="center">
+  <a href="https://kaushikb.com">
+    <img src="./banner.svg" alt="Kaushik Balasundar - Robotics Systems Architect" width="100%" />
+  </a>
+</p>
 
-I am a robotics systems architect at **Google (Intrinsic)**, developing requirements to build systems that scale for safety-critical applications in the real world.
+<p align="center">
+  <a href="https://kaushikb.com"><img src="https://img.shields.io/badge/kaushikb.com-E84C22?style=for-the-badge&logo=googlechrome&logoColor=white" alt="kaushikb.com" /></a>
+  <a href="https://www.linkedin.com/in/kaushik-balasundar/"><img src="https://img.shields.io/badge/LinkedIn-11151B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/kaushik_5498"><img src="https://img.shields.io/badge/X-11151B?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:kaushik5498@gmail.com"><img src="https://img.shields.io/badge/Email-009B8D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-[kaushikb.com](https://kaushikb.com) · [LinkedIn](https://www.linkedin.com/in/kaushik-balasundar/) · [X](https://twitter.com/kaushik_5498) · [Email](mailto:kaushik5498@gmail.com)
+<br />
 
----
+Hi, I'm Kaushik. I design and build robotics systems that need to hold up in the real world, starting from safety requirements all the way down to simulation, control, and hardware.
 
-#### Focus Areas
-- **Safety-Critical Surgical Robotics** (CMU MRSD, Smith+Nephew, Noah Medical): Subsystem architecture, deterministic state machines, intraoperative registration, ergonomic continuum teleoperation, and a US patent-pending bone-implant impingement visualization algorithm.
-- **Physical AI & Simulation** (Google / Intrinsic): Core contributor to the open-source [AI for Industry Challenge](https://github.com/intrinsic-dev/aic) (`intrinsic-dev/aic`), bridging MuJoCo and Gazebo simulation parity, compliant cable manipulation, and Flowstate digital twins.
-- **Control & Multi-Robot Systems** (IISc, Dubai Future Labs, Google X / Everyday Robots): Dynamic torque modeling across mobile manipulator fleets, model-free manipulation control, dynamic visual SLAM, and multi-agent path finding.
+Right now I'm at **Google (Intrinsic)** working on industrial physical AI, simulation parity, and developer tooling (including the open-source [AI for Industry Challenge](https://github.com/intrinsic-dev/aic)). Before this, I spent a few years building safety-critical surgical robotics at **Smith+Nephew** and **Noah Medical**, modeled manipulator fleets at **Google X (Everyday Robots)**, and did my MS in Robotic Systems Development at **Carnegie Mellon**.
 
-#### Selected Open Source & Projects
-| Project | Focus |
-| :--- | :--- |
-| [**intrinsic-dev/aic**](https://github.com/intrinsic-dev/aic) | Core contributor to the AI for Industry Challenge simulation, admittance control, and ROS 2 toolkit |
-| [**magicreach**](https://github.com/kaushikbalasundar/magicreach) | 3D robotic workspace analysis studio, configuration optimizer, and Pixi + ROS 2 kinematic toolkit |
-| [**intrinsic-ai/sdk-ros**](https://github.com/intrinsic-ai/sdk-ros) | Upstream ROS 2 & force/torque transform contributions for Intrinsic SDK |
-| [**arthur_control**](https://github.com/hipsdontlie/arthur_control) | Autonomous robotic acetabular reaming control stack (CMU MRSD Surgical Capstone) |
-| [**kaushikb.com**](https://kaushikb.com) | Architecture portfolio, 9 exported CMU & IEEE research papers, hosted talks, and Fretboard Project Explorer |
+- **Lately:** Core contributor to [`intrinsic-dev/aic`](https://github.com/intrinsic-dev/aic) and building [`magicreach`](https://github.com/kaushikbalasundar/magicreach), a 3D robotic workspace analysis studio and Pixi + ROS 2 kinematic toolkit.
+- **Papers, talks & guitar strings:** [kaushikb.com](https://kaushikb.com)
+- **Stack:** `C++` · `Python` · `Rust` · `ROS 2` · `MuJoCo` · `Gazebo` · `PyBullet` · `Pixi`
 
-#### Talks & Community
-Always happy to connect for technical talks, workshops, or podcasts on safety-critical surgical robotics, physical AI simulation, and control systems. Previously co-founded the **Alphabot Robotics Community**, hosting founder conversations with robotics builders.
+<sub>*Most of my day-to-day engineering lives in internal company repositories, so the green squares below only reflect open-source and personal work.*</sub>
